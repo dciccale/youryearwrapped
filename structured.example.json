@@ -1,0 +1,49 @@
+{
+  "overallTheme": "Unstoppable Journey of Transformation",
+  "colorMood": "Radiant gold foundation with electric magenta and cyan energy bursts, creating a premium athletic aesthetic",
+  "clips": [
+    {
+      "sceneTitle": "Distance Conquered",
+      "emotionalBeat": "Triumphant momentum building",
+      "openingShot": "Camera swoops low over abstract golden pathway made of flowing liquid metal, shimmering particles rising",
+      "mainSequence": "Path explodes into thousands of electric blue and magenta energy trails racing through space, forming abstract mountain silhouettes",
+      "closingMoment": "Trails converge into a radiant golden sphere that pulses with achievement energy",
+      "coreMetaphor": "Rivers of liquid gold representing accumulated distance, flowing and transforming into cosmic energy",
+      "cameraMovement": "Dynamic tracking shot transitioning to sweeping drone flythrough, ending with orbital pull-back",
+      "lighting": "Warm backlit gold with sharp magenta rim lighting, creating depth and energy",
+      "pacing": "mixed-intensity",
+      "textureNotes": "Liquid metal surfaces, glass-like particles, atmospheric volumetric fog, metallic reflections",
+      "veoPrompt": "Abstract golden pathway made of flowing liquid metal with shimmering particles. Path explodes into electric blue and magenta energy trails racing through space, forming abstract mountain silhouettes. Trails converge into radiant golden sphere. Camera tracks low then sweeps to drone flythrough ending with orbital pullback. Warm backlit gold with magenta rim lighting. Liquid metal surfaces, glass particles, volumetric fog. Mixed intensity pacing with slow-motion moments.",
+      "narratorContext": "You conquered 1200 kilometers - that's 28 marathons worth of ground covered!"
+    },
+    {
+      "sceneTitle": "Cardiovascular Breakthrough",
+      "emotionalBeat": "Power and internal transformation",
+      "openingShot": "Abstract pulsing geometric shapes in cyan and electric blue, representing heartbeat rhythms in 3D space",
+      "mainSequence": "Shapes morph and expand rapidly, growing 15% larger with each pulse, trailing golden particle systems, creating a sense of exponential growth",
+      "closingMoment": "Final massive pulse releases a shockwave of warm gold light that fills the frame",
+      "coreMetaphor": "Expanding geometric heart-like structures showing growth and improvement through scale and energy",
+      "cameraMovement": "Circular orbit tightening into dramatic push-in, then explosive camera shake on final pulse",
+      "lighting": "Electric cyan and blue glow from within shapes, contrasted with warm gold environmental lighting",
+      "pacing": "slow-motion-crescendo",
+      "textureNotes": "Translucent crystalline structures, energy plasma, light rays, particle explosions",
+      "veoPrompt": "Abstract pulsing geometric shapes in cyan and electric blue representing heartbeat in 3D. Shapes morph and expand 15% with each pulse, trailing golden particles showing exponential growth. Final massive pulse releases shockwave of warm gold light filling frame. Circular orbit camera tightens to dramatic push-in then explosive shake. Electric cyan blue glow from within, warm gold environmental light. Slow-motion building to crescendo. Translucent crystalline structures, energy plasma, light rays.",
+      "narratorContext": "15% improvement in VO2 max - you've reached elite athlete cardiovascular capacity!"
+    },
+    {
+      "sceneTitle": "Year of Transformation",
+      "emotionalBeat": "Celebratory culmination and triumph",
+      "openingShot": "Abstract calendar made of floating golden plates rotating in space, each plate representing a day",
+      "mainSequence": "Plates cascade and swirl together in rapid succession, creating a mesmerizing spiral. As they merge, they transform into exploding paint powder clouds of gold, magenta, and cyan",
+      "closingMoment": "Powder cloud settles into abstract trophy or crown shape glowing with achievement energy, then disperses into stars",
+      "coreMetaphor": "Days transforming into achievement - time becoming tangible celebration",
+      "cameraMovement": "Starts wide, spirals inward with the plates, then dramatic zoom out as powder explodes",
+      "lighting": "Bright golden key light with magenta and cyan fill creating vibrant celebration mood",
+      "pacing": "rapid-fire",
+      "textureNotes": "Metallic plates, powder particles, explosive paint clouds, glowing energy, star-like sparkles",
+      "veoPrompt": "Abstract calendar of floating golden plates rotating in space. Plates cascade and swirl into mesmerizing spiral, transforming into exploding paint powder clouds of gold, magenta, cyan. Powder settles into abstract trophy shape glowing with energy then disperses into stars. Camera starts wide, spirals inward with plates, dramatic zoom out on explosion. Bright golden key light with magenta cyan fill. Rapid-fire pacing. Metallic plates, powder particles, explosive paint, glowing energy, sparkles.",
+      "narratorContext": "365 days of showing up - you transformed discipline into lifestyle!"
+    }
+  ]
+}
+

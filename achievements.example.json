@@ -1,0 +1,26 @@
+{
+  "achievements": [
+    {
+      "metric": "1200 kilometers run",
+      "context": "Conquered diverse terrain across all seasons, from mountain trails to urban streets, pushing through rain, heat, and snow",
+      "funFact": "That's equivalent to running 28.5 marathons or circling Manhattan 24 times!",
+      "narration": "You ran 1200 kilometers this year. Through every season, every terrain. That's 28 marathons of pure determination.",
+      "emotionalTone": "triumphant"
+    },
+    {
+      "metric": "15% VO2 max improvement",
+      "context": "Reached elite athlete cardiovascular capacity through structured training, interval work, and consistent effort",
+      "funFact": "Your heart is now pumping oxygen 15% more efficiently than at the start of the year!",
+      "narration": "Your VO2 max jumped 15 percent. Elite athlete territory. Your heart evolved this year.",
+      "emotionalTone": "powerful"
+    },
+    {
+      "metric": "365 days of commitment",
+      "context": "Showed up consistently through challenges and victories, building habits that transformed your lifestyle",
+      "funFact": "You transformed discipline into a lifestyle, not just a goal!",
+      "narration": "365 days. Every single one. You showed up. Discipline became your new default.",
+      "emotionalTone": "celebratory"
+    }
+  ]
+}
+
